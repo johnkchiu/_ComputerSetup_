@@ -1,5 +1,11 @@
 # AI Development Setup
 
+## AI Skills
+```shell
+# Matt Pocock's skills
+npx skills@latest add mattpocock/skills --all --global
+```
+
 ## Ollama
 ```shell
 # Windows (Native)
